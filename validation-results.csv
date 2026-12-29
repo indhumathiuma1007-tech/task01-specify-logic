@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,run-log screenshot
+T02,Missing or empty input,ERROR: missing input_b,ERROR: missing input_b,PASS,run-log screenshot
+T03,Constraint violation,ERROR: invalid input_a,ERROR: invalid input_a,PASS,run-log screenshot
